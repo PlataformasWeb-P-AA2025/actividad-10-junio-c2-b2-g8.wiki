@@ -80,3 +80,12 @@ Evidéncia:
 
 <img width="837" alt="Screenshot 2025-06-10 at 9 16 26 am" src="https://github.com/user-attachments/assets/e2609fdd-9d1a-4f4b-a472-fd04b0d4ce81" />
 
+
+
+Hay algunos problemas en cuanto al uso de CGI:
+
+* Todo esta mezclado en un solo archivo y complica la modularidad e independencia del codigo.
+* En hello.py están juntas la lógica, el diseño (HTML) y la interacción con el usuario. Esto hace que el código sea:
+   * Difícil de entender,
+   * Complicado de modificar,
+   * Propenso a errores.
