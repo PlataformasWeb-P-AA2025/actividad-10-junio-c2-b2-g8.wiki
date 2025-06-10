@@ -89,3 +89,4 @@ Hay algunos problemas en cuanto al uso de CGI:
    * Difícil de entender,
    * Complicado de modificar,
    * Propenso a errores.
+
